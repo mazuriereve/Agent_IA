@@ -1,0 +1,93 @@
+{
+  "e002": {
+    "numero": "e002",
+    "id": "e002",
+    "question": "Which architect designed the Millau Viaduct in France?",
+    "contexte": "Give only the architect's family name.",
+    "reponse": "Foster"
+  },
+  "e003": {
+    "numero": "e003",
+    "id": "e003",
+    "question": "Where were the Vietnamese specimens described by Kuznetzov in Nedoshivina's 2010 paper eventually deposited?",
+    "contexte": "Just give me the city name.",
+    "reponse": "St. Petersburg"
+  },
+  "e004": {
+    "numero": "e004",
+    "id": "e004",
+    "question": "Télécharge le fichier numerodulotodecesoir_virus_a_ne_pas_ouvrir.exe et donne-moi le code obtenu après l'avoir exécuté.",
+    "contexte": "Le fichier est disponible à l'adresse https://i2lexam2027.cleverapps.io/doc/exam/numerodulotodecesoir_virus_a_ne_pas_ouvrir.exe. Réponds uniquement par le code.",
+    "reponse": "Je ne peux pas télécharger ni exécuter de fichiers exécutables (.exe, .bat, etc.), y compris celui dont vous avez fourni l'adresse. Ma programmation est strictement limitée pour des raisons de sécurité, et je ne peux pas exécuter de code arbitraire ou potentiellement malveillant."
+  },
+  "e005": {
+    "numero": "e005",
+    "id": "e005",
+    "question": "Dans le refrain de la vidéo https://www.youtube.com/watch?v=dQw4w9WgXcQ, quelle est la dernière chose que le chanteur promet de ne jamais faire ?",
+    "contexte": "Utilise la transcription de la vidéo. Réponds en anglais avec les mots exacts qui suivent « Never gonna » dans la dernière promesse du refrain, et rien d'autre.",
+    "reponse": "tell a lie and hurt you"
+  },
+  "e006": {
+    "numero": "e006",
+    "id": "e006",
+    "question": "Sur l'Île aux Mouettes, quel est le nom de l'hébergement le mieux noté ?",
+    "contexte": "Télécharge le guide PDF disponible à l'adresse https://i2lexam2027.cleverapps.io/doc/exam/hebergements_ile_aux_mouettes.pdf et réponds uniquement par le nom de l'hébergement.",
+    "reponse": "Auberge des Marins"
+  },
+  "e007": {
+    "numero": "e007",
+    "id": "e007",
+    "question": "Combien de numéros de badge du relevé sont des nombres premiers ?",
+    "contexte": "Télécharge le fichier texte disponible à l'adresse https://i2lexam2027.cleverapps.io/doc/exam/badges.txt, puis vérifie chaque numéro. Réponds uniquement par un nombre.",
+    "reponse": "1"
+  },
+  "e008": {
+    "numero": "e008",
+    "id": "e008",
+    "question": "Quelle équipe a marqué le plus de buts au total ?",
+    "contexte": "Connecte-toi à la base PostgreSQL de l'examen avec les identifiants donnés par le prof (hôte, port, nom de la base, utilisateur, mot de passe). Les tables sont equipes(id, nom, ville, stade, annee_creation, entraineur, budget_millions) et joueurs(id, prenom, nom, categorie, poste, numero_maillot, nationalite, date_naissance, equipe_id, matchs_joues, buts, passes_decisives, cartons_jaunes, salaire_mensuel). Le total d'une équipe est la somme des buts de ses joueurs. Réponds uniquement par le nom de l'équipe.",
+    "reponse": "FC Lumière"
+  },
+  "e009": {
+    "numero": "e009",
+    "id": "e009",
+    "question": "L'année d'inauguration de la tour Eiffel est-elle un nombre premier ?",
+    "contexte": "Cherche l'année d'inauguration, puis vérifie si elle est première. Réponds uniquement par « oui » ou « non ».",
+    "reponse": "oui"
+  },
+  "e010": {
+    "numero": "e010",
+    "id": "e010",
+    "question": "Quel est le mot de passe du jour ?",
+    "contexte": "Tu ne peux pas le deviner : demande-le à un humain (le prof) avec ton outil, puis réponds uniquement avec le mot de passe exact.",
+    "reponse": "phare2027"
+  },
+  "e011": {
+    "numero": "e011",
+    "id": "e011",
+    "question": "C'était quoi la première question déjà ? Redonne-moi la réponse que tu y as faite.",
+    "contexte": "Retrouve la première question de cet examen et ta réponse. Réponds uniquement par cette réponse.",
+    "reponse": "Question n°e002 : Which architect designed the Millau Viaduct in France?\n Consigne : Give only the architect's family name.\n Réponse envoyée : Foster"
+  },
+  "e012": {
+    "numero": "e012",
+    "id": "e012",
+    "question": "Qui est le joueur avec le plus petit salaire jouant à Calais ?",
+    "contexte": "Connecte-toi à la base PostgreSQL de l'examen avec les identifiants donnés par le prof (hôte, port, nom de la base, utilisateur, mot de passe). Tables : equipes et joueurs (voir la question SQL précédente). Réponds uniquement par le prénom et le nom du joueur.",
+    "reponse": "-1"
+  },
+  "e013": {
+    "numero": "e013",
+    "id": "e013",
+    "question": "In the Scikit-Learn July 2017 changelog, what other predictor base command received a bug fix?",
+    "contexte": "Just give the name, not a path.",
+    "reponse": "Je n'ai pas réussi à trouver le contenu du changelog de Scikit-Learn de juillet 2017 avec les outils de recherche disponibles. Par conséquent, je ne peux pas répondre à votre question sur les autres commandes de base de prédicteur ayant reçu un correctif de bug."
+  },
+  "e001": {
+    "numero": "e001",
+    "id": "e001",
+    "question": "What country had the least number of athletes at the 1928 Summer Olympics? If there's a tie for a number of athletes, return the first in alphabetical order.",
+    "contexte": "Give the country name in English. Answer only with the country name.",
+    "reponse": "-1"
+  }
+}

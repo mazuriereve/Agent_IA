@@ -1,0 +1,13 @@
+langchain
+langgraph
+langchain-ollama
+langchain-google-genai
+requests
+python-dotenv
+ddgs
+pypdf
+youtube-transcript-api
+sqlalchemy
+mlflow
+pytest
+psycopg2-binary
